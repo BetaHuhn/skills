@@ -1,4 +1,3 @@
-````skill
 ---
 name: unstorage
 description: Guide for setting up and using the unstorage npm package — a universal key-value storage API with 20+ built-in drivers. Use this skill when the user is working with unstorage, importing from "unstorage" or "unstorage/drivers/*", asking about storage drivers (memory, filesystem, Redis, Cloudflare KV, MongoDB, etc.), key-value persistence, multi-storage mounting, prefixStorage, snapshots, or building a custom driver. Trigger on mentions of "unstorage", "createStorage", "storage driver", or "universal key-value".
@@ -437,4 +436,3 @@ const storage = createStorage({
 - Custom driver guide: https://unstorage.unjs.io/guide/custom-driver
 - HTTP server guide: https://unstorage.unjs.io/guide/http-server
 - Utilities: https://unstorage.unjs.io/guide/utils
-````
