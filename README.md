@@ -7,6 +7,7 @@ A collection of skills for use with AI coding tools, installable via [skills.sh]
 | Skill | Description |
 |-------|-------------|
 | [bits-ui](./bits-ui/SKILL.md) | Guide for building UI components with [Bits UI](https://bits-ui.com), the headless Svelte 5 component library. |
+| [unstorage](./unstorage/SKILL.md) | Guide for setting up and using [unstorage](https://unstorage.unjs.io/), a universal key-value storage API with 20+ built-in drivers. |
 
 ## Usage
 
